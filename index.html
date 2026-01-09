@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bhavana Shettygari | Junior HTML Developer</title>
+
+    <style>
+        /* ---------- GENERAL ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: linear-gradient(120deg, #f6f9ff, #e3f2fd);
+            color: #333;
+        }
+
+        /* ---------- HEADER ---------- */
+        header {
+            background: linear-gradient(90deg, #1565c0, #1e88e5);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            animation: slideDown 1s ease;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        /* ---------- NAVBAR ---------- */
+        nav {
+            background-color: #0d47a1;
+            padding: 12px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffeb3b;
+        }
+
+        /* ---------- SECTIONS ---------- */
+        section {
+            padding: 50px 20px;
+            max-width: 900px;
+            margin: auto;
+            animation: fadeIn 1.5s ease;
+        }
+
+        h2 {
+            color: #1565c0;
+            margin-bottom: 15px;
+            border-left: 5px solid #1e88e5;
+            padding-left: 10px;
+        }
+
+        /* ---------- SKILLS ---------- */
+        .skills span {
+            display: inline-block;
+            background: #1e88e5;
+            color: white;
+            padding: 8px 15px;
+            margin: 8px;
+            border-radius: 20px;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .skills span:hover {
+            background: #0d47a1;
+            transform: scale(1.1);
+        }
+
+        /* ---------- FORM ---------- */
+        form {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        form button {
+            background: #1e88e5;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        form button:hover {
+            background: #0d47a1;
+            transform: translateY(-2px);
+        }
+
+        /* ---------- FOOTER ---------- */
+        footer {
+            background: #0d47a1;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        /* ---------- ANIMATIONS ---------- */
+        @keyframes slideDown {
+            from { transform: translateY(-50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Bhavana Shettygari</h1>
+    <p>Junior HTML Developer | Frontend Enthusiast</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate beginner web developer who enjoys creating clean,
+        user-friendly websites. This assignment demonstrates my skills in
+        HTML, CSS, basic JavaScript, and responsive design.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript (Basics)</span>
+        <span>Responsive Design</span>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Get in Touch</h2>
+    <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Bhavana Shettygari | Junior HTML Developer</p>
+</footer>
+
+<script>
+    function sendMessage(event) {
+        event.preventDefault();
+        alert("Thank you! Your message has been sent 😊");
+    }
+</script>
+
+</body>
+</html>
